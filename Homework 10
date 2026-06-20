@@ -1,0 +1,17 @@
+cd ..
+mkdir supplemental_chapter_10
+cd supplemental_chapter_10
+touch problem1.py problem2.py problem3.py problem4.py problem5.py
+touch path.txt sample.txt
+python problem1.py
+python problem2.py
+python problem3.py
+python problem4.py
+python problem5.py
+git status
+git add .
+git commit -m "Complete supplemental chapter 10"
+git push
+git push -u origin main
+mkdir test_python_files
+touch test_python_files/test1.py test_python_files/test2.py
